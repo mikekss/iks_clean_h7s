@@ -1,0 +1,21 @@
+# Игнорируем результаты компиляции
+**/Debug/
+**/Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# Временный мусор самой IDE
+.metadata/
+RemoteSystemsTempFiles/
+*.tmp
+*.bak
+
+# Локальные настройки пользователя (чтобы не затирать пути на разных ПК)
+**/XCubeMEMS1/
